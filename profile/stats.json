@@ -5,9 +5,9 @@
   "followers": 71,
   "issues": 5,
   "language_repositories": [
+    "Concyclics/MemForest",
     "Concyclics/HiAE",
     "Concyclics/IdxMem",
-    "Concyclics/MemForest",
     "Concyclics/XtraStock",
     "Concyclics/Concyclics",
     "Concyclics/GraphMem",
@@ -83,6 +83,6 @@
   },
   "source": "graphql-contributions",
   "total_forks": 18,
-  "total_stars": 188,
+  "total_stars": 189,
   "username": "Concyclics"
 }
